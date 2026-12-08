@@ -1,0 +1,27 @@
+
+# Composer dependencies
+/vendor/
+
+# VS Code workspace settings
+/.vscode/
+
+# Environment and secret configuration
+.env
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Legacy local database bootstrap and connection configuration
+/admin/db_config.php
+/.continue/

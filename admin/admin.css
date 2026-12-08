@@ -1,0 +1,494 @@
+:root {
+  --admin-color-white: white;
+  --admin-color-navy: #020026;
+  --admin-color-gray: grey;
+  --admin-color-charcoal: #555;
+  --admin-color-success: #4caf50;
+  --admin-color-active-row: #d6d6d6;
+  --admin-color-white-shadow: rgba(255, 255, 255, 0.6);
+  --admin-color-neutral-shadow: rgb(183, 183, 183);
+  --admin-color-gold: rgb(224, 172, 2);
+  --admin-color-orange: rgb(169, 43, 169);
+  --admin-color-purple: purple;
+  --admin-color-red: red;
+  --admin-color-green: green;
+  --admin-color-burnt-orange: rgb(190, 53, 3);
+  --admin-color-rust: rgb(171, 56, 14);
+  --admin-color-terracotta: rgb(217, 126, 93);
+  --admin-color-form-gray: #e1e1e1;
+  --admin-color-border-gray: rgb(231, 227, 227);
+}
+
+body {
+  background-color: var(--admin-color-white) !important;
+}
+.favicon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+/* The side navigation menu */
+.sidebar {
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: var(--admin-color-navy);
+  position: fixed;
+  height: 100%;
+  overflow: auto;
+}
+
+/* Sidebar links */
+.header {
+  border-bottom: 1px solid var(--admin-color-gray);
+  /* box-shadow: 0 1px 5px var(--admin-color-neutral-shadow); */
+  padding: 25px 0px 10px 0px;
+  color: var(--admin-color-white);
+  text-align: center;
+}
+.sidebar a {
+  display: block;
+  color: var(--admin-color-white);
+  padding: 16px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.text-dark{
+  text-decoration: none !important ;
+}
+/* Links on mouse-over */
+.sidebar a:hover {
+  background-color: var(--admin-color-charcoal);
+  color: var(--admin-color-white);
+}
+.sidebar-logout {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  background: transparent;
+  color: var(--admin-color-white);
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+.sidebar-logout:hover {
+  background-color: var(--admin-color-charcoal);
+}
+.modal-body .sidebar-logout {
+  padding: 8px 16px;
+}
+/* Active/current link */
+.sidebar a.active {
+  background-color: var(--admin-color-success);
+  color: var(--admin-color-white);
+}
+.modal-body .nav-link.active {
+  background-color: var(--admin-color-success);
+  color: var(--admin-color-white);
+}
+.table.table-hover tbody tr.post-row-active > td {
+  background-color: var(--admin-color-active-row);
+}
+.sidebar-ex {
+  background-color: var(--admin-color-white);
+  border-radius: 10px;
+}
+.sidebar-ex:hover {
+  background-color: var(--admin-color-white) !important;
+}
+.sidebar-border {
+  border-right: 3px solid var(--admin-color-navy);
+  box-shadow: 0 3px 8px var(--admin-color-white-shadow);
+}
+
+/* Page content. The value of the margin-left property should match the value of the sidebar's width property */
+div.content {
+  margin-left: 200px;
+  /* padding: 1px 16px; */
+  height: auto;
+}
+.d-bd {
+  background-color: var(--admin-color-white);
+  /* background-color: var(--admin-color-gold); */
+  font-size: xx-large;
+  font-weight: 600;
+  padding: 0.5rem 0rem 0.5rem 2rem;
+  /* margin-bottom: 1rem !important; */
+}
+/* .analytics{
+    height:80px;
+    width:21%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    
+} */
+
+.upload-logo {
+  font-size: larger;
+  font-weight: 500;
+}
+
+.trouble {
+  height: 80px;
+  width: 21%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: var(--admin-color-white);
+  font-size: large;
+  border-radius: 10px;
+  box-shadow: 0 5px 10px var(--admin-color-neutral-shadow);
+}
+.trouble i {
+  margin-right: 10px;
+  color: var(--admin-color-gold);
+}
+
+.trouble .num {
+  font-size: 20px;
+  font-weight: 600;
+}
+.dash-img-dis {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.con-img-dis {
+  display: flex;
+}
+.bold {
+  font-size: small;
+}
+.dash-con {
+  max-width: 200px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.scoop-con{
+  text-align: center;
+}
+.scoop {
+  display: inline-block;
+  background-color: var(--admin-color-orange);
+  padding: 0px 10px 4px 10px;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--admin-color-white);
+  transform: skew(-20deg);
+}
+
+.nav-page {
+  font-size: x-large;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 600;
+  margin-bottom: 0.5rem !important;
+  background-color: var(--admin-color-navy);
+  color: var(--admin-color-white);
+  border-radius: 30px;
+  width: 200px;
+  margin-left: 2.3rem;
+  padding: 10px 20px 10px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: inline;
+}
+.snbtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 10px;
+  background-color: var(--admin-color-purple);
+  color: var(--admin-color-white);
+  border: 3px solid var(--admin-color-red);
+  border-radius: 50%;
+  height: 30px;
+  width: 30px;
+}
+.snbtn:hover {
+  color: var(--admin-color-white);
+}
+.total-a-con {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+.browser {
+  max-width: 120px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.hamburger {
+  font-size: xx-large;
+}
+
+/* /////////  modal  ///// */
+
+.mod-icon {
+  font-size: 28px;
+  color: var(--admin-color-navy);
+}
+.modal-left {
+  position: fixed;
+  margin: auto;
+  width: 250px;
+  height: auto;
+  top: 0;
+  left: 0;
+  transform: translate3d(-100%, 0, 0);
+  transition: transform 0.2s ease-in-out;
+}
+.bella {
+  width: 100%;
+  background-color: var(--admin-color-white);
+  border-radius: 10px;
+  font-size: 40px;
+  font-weight: 500;
+  font-family: "Italianno", cursive;
+}
+.bella a {
+  display: block;
+  color: var(--admin-color-white);
+  padding-left: 20px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.moda,
+.moda-head {
+  background-color: var(--admin-color-navy);
+}
+.moda a {
+  color: var(--admin-color-white);
+}
+.moda a:hover {
+  background-color: var(--admin-color-gray);
+}
+.moda a:active {
+  background-color: var(--admin-color-green);
+}
+.display {
+  display: none;
+  margin-left: 1.8rem;
+  margin-right: 1rem;
+}
+
+.th-bg {
+  background-color: var(--admin-color-burnt-orange);
+  color: var(--admin-color-white);
+}
+.btn-color{
+  background-color: var(--admin-color-rust);
+}
+.table-bg {
+  background-color: var(--admin-color-terracotta);
+  color: var(--admin-color-white);
+}
+.table-bg:hover {
+  color: var(--admin-color-white) !important;
+}
+.formBg {
+  background-color: var(--admin-color-form-gray);
+  padding: 2rem;
+  border-radius: 20px;
+}
+.profile-display {
+  display: flex;
+  justify-content: center;
+}
+.error-p {
+  color: var(--admin-color-red);
+  font-size: smaller;
+}
+
+.visit-list {
+  padding: 0px;
+  margin: 0px;
+  list-style: none;
+  font-family: "Times New Roman", Times, serif;
+  font-size: large;
+  margin-left: 15px;
+}
+.visit-list li {
+  margin-bottom: 8px;
+}
+
+#update-logo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.chage-btn {
+  padding: 5px 30px 3px 30px;
+  border-radius: 20px;
+}
+.logo-img {
+  width: 300px;
+  height: 150px;
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  border: 1px solid var(--admin-color-border-gray);
+}
+.favicon-img {
+  width: 200px;
+  height: 200px;
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  border: 1px solid var(--admin-color-border-gray);
+}
+
+.current-pic{
+  margin-bottom: 5px;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.media-gallery{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+.media-item{
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.media-item img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media screen and (max-width: 990px) {
+  .trouble {
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+  }
+  .dash-con {
+    max-width: 100px;
+  }
+}
+
+/* On screens that are less than 700px wide, make the sidebar into a topbar */
+@media screen and (max-width: 750px) {
+  .remove {
+    display: none;
+  }
+  .dash-img-dis {
+    display: none;
+  }
+  .dash-img-col {
+    display: none;
+  }
+}
+
+/* On screens that are less than 700px wide, make the sidebar into a topbar */
+@media screen and (max-width: 700px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    display: none;
+  }
+  .sidebar a {
+    float: left;
+  }
+
+  div.content {
+    margin-left: 0;
+  }
+  .trouble {
+    display: flex;
+    flex-direction: column;
+    font-size: 15px;
+    width: 40%;
+    height: 70px;
+  }
+  .nav-page {
+    width: 190px !important;
+    font-size: 20px !important;
+    margin-top: 2px;
+  }
+  .display {
+    display: inline;
+    margin: 0rem 0.4rem 0rem 1rem;
+  }
+  .num {
+    font-size: 18px !important;
+  }
+  .nav-page {
+    width: 150px;
+    font-size: 14px;
+    margin-top: 1px;
+    margin-left: 10px !important;
+  }
+  .mod-icon {
+    font-size: 20px !important;
+  }
+  .dash-img-dis {
+    display: none;
+  }
+  .bold {
+    font-size: x-small;
+  }
+}
+
+/* On screens that are less than 400px, display the bar vertically, instead of horizontally */
+@media screen and (max-width: 400px) {
+  .total-a-con {
+    gap: 1.5rem;
+  }
+  .sidebar {
+    display: none;
+  }
+  .sidebar a {
+    text-align: center;
+    float: none;
+  }
+  div.content {
+    margin-left: 0;
+  }
+  .dash-con {
+    display: none;
+  }
+  .display {
+    display: inline;
+    margin-left: 1.5rem !important;
+  }
+  .nav-page {
+    width: 150px;
+    font-size: 14px;
+    margin-top: 1px;
+    margin-left: 10px !important;
+  }
+  .mod-icon {
+    font-size: 20px !important;
+  }
+  .remove {
+    display: none;
+  }
+  .num {
+    font-size: 18px !important;
+  }
+  .bold {
+    font-size: x-small;
+  }
+  .comment {
+    max-width: 50px;
+  }
+  .scoop-sm-dis{
+    display: none;
+  }
+}

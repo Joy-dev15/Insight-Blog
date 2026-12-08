@@ -1,0 +1,57 @@
+CREATE TABLE category (
+    id INT PRIMARY KEY NOT NULL AUTO_INCREMENT,
+    name VARCHAR(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE news (
+    id INT PRIMARY KEY NOT NULL AUTO_INCREMENT,
+    kicker VARCHAR(255) NOT NULL,
+    title VARCHAR(255) NOT NULL,
+    cat_id VARCHAR(255) NOT NULL,
+    content LONGTEXT NOT NULL,
+    picture VARCHAR(255) NOT NULL,
+    date DATETIME,
+    INDEX news_category_id (cat_id, id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE visitors (
+    visit_date DATE NOT NULL,
+    page_visited VARCHAR(191) NOT NULL,
+    page_views BIGINT UNSIGNED NOT NULL DEFAULT 0,
+    PRIMARY KEY (visit_date, page_visited)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE logo (
+    id INT PRIMARY KEY NOT NULL AUTO_INCREMENT,
+    picture VARCHAR(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE favicon (
+    id INT PRIMARY KEY NOT NULL AUTO_INCREMENT,
+    picture VARCHAR(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE post_comments (
+    id INT PRIMARY KEY NOT NULL AUTO_INCREMENT,
+    news_id INT NOT NULL,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(255) NOT NULL,
+    comment TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    INDEX comments_news_id (news_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE post_likes (
+    id INT PRIMARY KEY NOT NULL AUTO_INCREMENT,
+    news_id INT NOT NULL,
+    visitor_token CHAR(64) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    UNIQUE KEY unique_post_like (news_id, visitor_token),
+    INDEX likes_news_id (news_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE admin (
+    id INT PRIMARY KEY NOT NULL AUTO_INCREMENT,
+    username VARCHAR(255) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
