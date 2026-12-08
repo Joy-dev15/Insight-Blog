@@ -46,11 +46,19 @@ Insight Blog uses PHP for server-side application logic and MySQL for content st
 
 ### Desktop home page
 
-![Insight Blog desktop home page](docs/screenshots/home-desktop.png)
+![Insight Blog desktop home page](docs/screenshots/desktop-home.jpeg)
 
-### Mobile news page
+### Desktop Music page
 
-![Insight Blog mobile news page](docs/screenshots/news-mobile.png)
+![Insight Blog Music page on desktop](docs/screenshots/desktop-music.jpeg)
+
+### Mobile Viral Insights
+
+![Insight Blog Viral Insights page displayed on a phone](docs/screenshots/mobile-viral-insights.jpeg)
+
+### Article detail page
+
+![Insight Blog article detail with comments and related content](docs/screenshots/desktop-article.jpeg)
 
 ## Technologies
 
